@@ -312,15 +312,15 @@
 
   <div class="entry">
     <div class="entry-header">
-      <h3>Big Data Lab Environment (coursework)</h3>
-      <div class="meta">Oct–Nov 2026</div>
+      <h3>CVM Investment Funds Lakehouse Pipeline</h3>
+      <div class="meta">Oct–Dec 2026</div>
     </div>
     <div class="subrow">
-      <span>Docker, Spark, Kafka, Airflow, Delta Lake, MinIO, NoSQL</span>
+      <span>PySpark, Delta Lake, Kafka, Airflow, MinIO, MongoDB, Grafana, Streamlit, Azure</span>
     </div>
-    <div class="repo"><a href="https://github.com/lucasmalinski/ceub-bigdata" target="_blank">github.com/lucasmalinski/ceub-bigdata</a></div>
+    <div class="repo"><a href="https://github.com/lucasmalinski/cvm-lakehouse" target="_blank">github.com/lucasmalinski/cvm-lakehouse</a></div>
     <ul>
-      <li>Set up Spark, Kafka, Airflow, MinIO, Metabase, messaging (RabbitMQ, Redis) and NoSQL stores (MongoDB, Cassandra, Neo4j) in Docker-based labs on Linux; extended the Spark image with Delta Lake and benchmarked CSV, JSON, Parquet, Avro and ORC.</li>
+      <li>End-to-end Medallion Lakehouse on CVM public fund portfolio disclosures (~156k positions/month, 3,435 funds, 99.8% CVM registry enrichment): MinIO Bronze to Kafka JSON to PySpark ACID Delta Lake (Silver + 3 Gold tables), orchestrated by Airflow, served via MongoDB/Cosmos DB to a Streamlit analytics dashboard and monitored in Grafana on Azure behind Cloudflare Zero Trust.</li>
     </ul>
   </div>
 
