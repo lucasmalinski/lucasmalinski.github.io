@@ -320,7 +320,7 @@
     </div>
     <div class="repo"><a href="https://github.com/lucasmalinski/cvm-lakehouse" target="_blank">github.com/lucasmalinski/cvm-lakehouse</a></div>
     <ul>
-      <li>Lakehouse Medalhão ponta a ponta sobre carteiras de fundos da CVM (156 mil+ posições/mês, 3.435 fundos, 99,8% de enriquecimento cadastral, ~68 s/mês): ingestão em streaming com cache por ETag no MinIO Bronze → Kafka JSON → PySpark Delta Lake ACID (broadcast join, shuffle ajustado, compressão Parquet/Snappy e redução de ~80% em 3 tabelas Gold) → Airflow, MongoDB/Cosmos DB, Streamlit e Grafana na Azure sob Cloudflare Zero Trust.</li>
+      <li>Lakehouse Medalhão ponta a ponta sobre carteiras de fundos da CVM projetado para a série histórica (~50 GB brutos; 156 mil posições/mês, 3.435 fundos, 99,8% de enriquecimento, 68 s/mês): reduz 157 MB de CSV bruto no Bronze para 23 MB na Silver Delta e 4,5 MB na Gold (redução de 97%, projetando ~1,4 GB na Gold para 20 anos), orquestrado no Airflow com Kafka, PySpark, MongoDB/Cosmos DB, Streamlit e Grafana na Azure sob Cloudflare Zero Trust.</li>
     </ul>
   </div>
 

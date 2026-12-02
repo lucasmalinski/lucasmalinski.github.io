@@ -320,7 +320,7 @@
     </div>
     <div class="repo"><a href="https://github.com/lucasmalinski/cvm-lakehouse" target="_blank">github.com/lucasmalinski/cvm-lakehouse</a></div>
     <ul>
-      <li>End-to-end Medallion Lakehouse on CVM fund portfolios (156k+ positions/month, 3,435 funds, 99.8% registry enrichment, ~68s full-month run): streaming ingestion with ETag cache to MinIO Bronze → Kafka JSON → PySpark Delta Lake ACID (broadcast join, tuned shuffle, Parquet/Snappy compression, ~80% row reduction into 3 Gold tables) → Airflow, MongoDB/Cosmos DB, Streamlit, and Grafana on Azure behind Cloudflare Zero Trust.</li>
+      <li>End-to-end Medallion Lakehouse on CVM fund portfolios designed for the full ~50 GB historical series (156k positions/month, 3,435 funds, 99.8% registry enrichment, 68s/month): compresses 157 MB raw CSV Bronze down to 23 MB Silver Delta and 4.5 MB Gold (97% reduction, projecting ~1.4 GB Gold for 20 years), orchestrated by Airflow with Kafka, PySpark, MongoDB/Cosmos DB, Streamlit, and Grafana on Azure behind Cloudflare Zero Trust.</li>
     </ul>
   </div>
 
